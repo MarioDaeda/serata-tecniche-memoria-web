@@ -138,7 +138,7 @@
 
       <div id="dashboard-banner" class="dashboard-banner" role="status" hidden></div>
 
-      <nav class="tab-bar" role="tablist" aria-label="Viste della Regia Live">
+      <nav class="tab-bar" role="tablist" aria-label="Viste della Regia Live" hidden>
         <button
           type="button"
           class="tab-btn is-active"
@@ -187,14 +187,14 @@
     </header>
 
     <main class="dashboard-main">
-      <!-- TAB 1: LIVE PER CATEGORIE -->
-      <section id="panel-live" class="tab-panel is-active" role="tabpanel" aria-labelledby="tab-live">
+      <!-- TAB 1: LIVE PER CATEGORIE (nascosta: vista unica riepilogo attiva) -->
+      <section id="panel-live" class="tab-panel" role="tabpanel" aria-labelledby="tab-live" hidden>
         <div id="live-kpi-strip" class="kpi-strip"></div>
         <div id="live-categories-grid" class="categories-grid"></div>
       </section>
 
-      <!-- TAB 2: CONFRONTO PRIMA -> DOPO -->
-      <section id="panel-rounds" class="tab-panel" role="tabpanel" aria-labelledby="tab-rounds" hidden>
+      <!-- TAB 2: CONFRONTO PRIMA -> DOPO (VISTA UNICA DI RIEPILOGO) -->
+      <section id="panel-rounds" class="tab-panel is-active" role="tabpanel" aria-labelledby="tab-rounds">
         <div class="panel-header-row">
           <div>
             <h2 id="rounds-panel-title" class="panel-title">Confronto Prima (Senza tecniche) → Dopo (Con tecniche)</h2>

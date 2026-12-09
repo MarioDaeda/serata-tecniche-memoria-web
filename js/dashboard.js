@@ -38,7 +38,7 @@ const state = {
   filterRound: "ALL",
   filterTest: "ALL",
   sectionCategoryFilter: "ALL",
-  activeTab: "live",
+  activeTab: "rounds",
   autoRefresh: true,
   refreshTimerId: null,
   isRefreshing: false,
