@@ -1,8 +1,8 @@
 {
   "testId": "B",
   "title": "Test B — Batteria Parallela",
-  "subtitle": "6 sezioni · 92 punti totali · 0 suggerimenti",
-  "rubricTotal": 92,
+  "subtitle": "6 sezioni · 88 punti totali · 0 suggerimenti",
+  "rubricTotal": 88,
   "sections": [
     {
       "id": "cifre",
@@ -85,33 +85,29 @@
       "id": "vocaboli",
       "type": "vocab",
       "enabled": true,
-      "title": "12 vocaboli in 4 lingue",
-      "instructionStudy": "Memorizza i 12 vocaboli stranieri con la rispettiva traduzione italiana (6 minuti — 30 secondi per vocabolo).",
-      "instructionRecall": "Scrivi la traduzione nella lingua indicata (raggruppati per lingua, ordine interno mescolato). Spunta «Già nota» solo se conoscevi già il termine prima di questa serata (4 minuti).",
-      "studySeconds": 360,
-      "recallSeconds": 240,
-      "maxRecallPoints": 12,
+      "title": "8 vocaboli in 4 lingue",
+      "instructionStudy": "Memorizza gli 8 vocaboli stranieri con la rispettiva traduzione italiana (4 minuti — 30 secondi per vocabolo).",
+      "instructionRecall": "Scrivi la traduzione nella lingua indicata (raggruppati per lingua, ordine interno mescolato). Spunta «Già nota» solo se conoscevi già il termine prima di questa serata (3 minuti).",
+      "studySeconds": 240,
+      "recallSeconds": 180,
+      "maxRecallPoints": 8,
       "maxComprehensionPoints": 0,
       "groupByLanguageInRecall": true,
       "items": [
         { "id": "v01", "language": "Spagnolo", "foreign": "ardilla", "italian": "scoiattolo", "accepted": ["ardilla"] },
         { "id": "v02", "language": "Spagnolo", "foreign": "columpio", "italian": "altalena", "accepted": ["columpio"] },
-        { "id": "v03", "language": "Spagnolo", "foreign": "ladrillo", "italian": "mattone", "accepted": ["ladrillo"] },
         { "id": "v04", "language": "Francese", "foreign": "balai", "italian": "scopa", "accepted": ["balai"] },
         { "id": "v05", "language": "Francese", "foreign": "tiroir", "italian": "cassetto", "accepted": ["tiroir"] },
-        { "id": "v06", "language": "Francese", "foreign": "poubelle", "italian": "cestino dei rifiuti", "accepted": ["poubelle"] },
         { "id": "v07", "language": "Inglese", "foreign": "walrus", "italian": "tricheco", "accepted": ["walrus"] },
         { "id": "v08", "language": "Inglese", "foreign": "ladle", "italian": "mestolo", "accepted": ["ladle"] },
-        { "id": "v09", "language": "Inglese", "foreign": "hinge", "italian": "cardine / cerniera", "accepted": ["hinge"] },
         { "id": "v10", "language": "Tedesco", "foreign": "Seife", "italian": "sapone", "accepted": ["Seife"] },
-        { "id": "v11", "language": "Tedesco", "foreign": "Zwiebel", "italian": "cipolla", "accepted": ["Zwiebel"] },
-        { "id": "v12", "language": "Tedesco", "foreign": "Taube", "italian": "piccione", "accepted": ["Taube"] }
+        { "id": "v11", "language": "Tedesco", "foreign": "Zwiebel", "italian": "cipolla", "accepted": ["Zwiebel"] }
       ],
       "recallOrder": [
-        "v02", "v03", "v01",
-        "v06", "v04", "v05",
-        "v08", "v09", "v07",
-        "v12", "v10", "v11"
+        "v02", "v01",
+        "v05", "v04",
+        "v08", "v07",
+        "v11", "v10"
       ]
     },
     {
