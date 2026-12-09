@@ -1,39 +1,39 @@
 :root {
-  --bg: #f4f7fb;
+  --bg: #f7f6f2;
   --surface: #ffffff;
-  --surface-alt: #f8fafc;
-  --text: #0f172a;
-  --text-muted: #475569;
-  --text-faint: #64748b;
-  --border: #dbe3ee;
-  --border-strong: #cbd5e1;
+  --surface-alt: #f2f0ea;
+  --text: #141413;
+  --text-muted: #4b4a45;
+  --text-faint: #6f6d66;
+  --border: #e4e2dc;
+  --border-strong: #cfccc3;
 
-  --primary: #1d4ed8;
-  --primary-hover: #1e40af;
-  --primary-soft: #eff6ff;
+  --primary: #1e40af;
+  --primary-hover: #1e3a8a;
+  --primary-soft: #eef2ff;
 
-  --study: #0369a1;
-  --study-bg: #e0f2fe;
-  --study-border: #7dd3fc;
+  --study: #0f5275;
+  --study-bg: #ecf6fb;
+  --study-border: #b6dced;
 
-  --recall: #b45309;
-  --recall-bg: #fef3c7;
-  --recall-border: #fcd34d;
+  --recall: #9a3412;
+  --recall-bg: #fff4ec;
+  --recall-border: #f5c9a8;
 
-  --danger: #dc2626;
-  --danger-bg: #fee2e2;
+  --danger: #b91c1c;
+  --danger-bg: #fef2f2;
   --success: #047857;
-  --success-bg: #d1fae5;
+  --success-bg: #ecfdf5;
   --info: #0f766e;
-  --info-bg: #ccfbf1;
+  --info-bg: #f0fdfa;
 
-  --radius-sm: 10px;
-  --radius-md: 14px;
-  --radius-lg: 18px;
-  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
-  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
-  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+  --shadow-sm: 0 1px 2px rgba(20, 20, 19, 0.04);
+  --shadow-md: 0 6px 20px rgba(20, 20, 19, 0.06);
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
 *,
@@ -1592,4 +1592,26 @@ body {
 .delta-badge.negative {
   background: var(--danger-bg);
   color: var(--danger);
+}
+
+
+/* ==================== ANTI-SLOP EDITORIAL POLISH ==================== */
+h1, h2, h3 {
+  letter-spacing: -0.02em;
+}
+
+.timer-pill,
+.score-value,
+.digit-cell,
+.digit-study-cell,
+.mono {
+  font-variant-numeric: tabular-nums;
+}
+
+.card {
+  box-shadow: var(--shadow-sm);
+}
+
+.btn {
+  letter-spacing: -0.01em;
 }

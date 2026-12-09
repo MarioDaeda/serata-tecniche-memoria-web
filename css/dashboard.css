@@ -1,14 +1,14 @@
 :root {
-  --bg-page: #09111f;
-  --bg-surface: #111c32;
-  --bg-elevated: #172540;
-  --bg-input: #0d1729;
-  --border-subtle: #283a5e;
-  --border-strong: #3b5384;
+  --bg-page: #0b0f16;
+  --bg-surface: #121822;
+  --bg-elevated: #18202c;
+  --bg-input: #0e141d;
+  --border-subtle: #242e3f;
+  --border-strong: #36455d;
 
-  --text-primary: #f8fafc;
+  --text-primary: #f5f7fa;
   --text-secondary: #cbd5e1;
-  --text-muted: #94a3b8;
+  --text-muted: #8b99ae;
 
   --accent-primary: #38bdf8;
   --accent-amber: #f59e0b;
@@ -18,18 +18,18 @@
 
   --cat-weekend: #38bdf8;
   --cat-mesi: #f59e0b;
-  --cat-nessuno: #f472b6;
+  --cat-nessuno: #fb7185;
 
   --r1-color: #38bdf8;
   --r2-color: #22c55e;
   --r3-color: #22c55e;
 
   --radius-sm: 8px;
-  --radius-md: 14px;
-  --radius-lg: 20px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
 
-  --font-sans: "Segoe UI", "Inter", system-ui, -apple-system, Arial, sans-serif;
-  --font-mono: "Consolas", "SFMono-Regular", "Liberation Mono", monospace;
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  --font-mono: "JetBrains Mono", "Consolas", "SFMono-Regular", monospace;
 }
 
 *,
@@ -1280,5 +1280,52 @@ select {
 
   .qr-form-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+
+/* ==================== ANTI-SLOP & MOBILE DASHBOARD POLISH ==================== */
+h1, h2, h3 {
+  letter-spacing: -0.02em;
+}
+
+.kpi-value,
+.pd-num,
+.pd-delta-pill,
+.pd-mult-pill,
+.score-cell,
+td.num {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 640px) {
+  .topbar {
+    padding: 12px 14px;
+    gap: 10px;
+  }
+  .topbar-controls {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .tabs-bar {
+    padding: 0 12px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .tab-btn {
+    padding: 10px 12px;
+    font-size: 0.88rem;
+  }
+  .dashboard-main {
+    padding: 14px 12px 28px;
+  }
+  .kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
   }
 }
