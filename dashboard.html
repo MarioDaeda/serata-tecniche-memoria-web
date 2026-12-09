@@ -91,24 +91,25 @@
               maxlength="48"
               placeholder="Codice serata (es. SERATA-1)"
               aria-label="Inserisci codice serata manualmente"
+              hidden
             >
-            <button type="button" id="btn-apply-session" class="btn btn-secondary btn-sm">Applica</button>
+            <button type="button" id="btn-apply-session" class="btn btn-secondary btn-sm" hidden>Applica</button>
           </div>
         </div>
 
-        <div class="control-group">
+        <div class="control-group" hidden>
           <label for="filter-round" class="control-label">Fase</label>
           <select id="filter-round" aria-label="Filtra per fase">
-            <option value="ALL">Tutte (Prima + Dopo)</option>
+            <option value="ALL" selected>Tutte (Prima + Dopo)</option>
             <option value="1">Prima (Senza tecniche)</option>
             <option value="2">Dopo (Con tecniche)</option>
           </select>
         </div>
 
-        <div class="control-group">
+        <div class="control-group" hidden>
           <label for="filter-test" class="control-label">Test</label>
           <select id="filter-test" aria-label="Filtra per test">
-            <option value="ALL">Tutti</option>
+            <option value="ALL" selected>Tutti</option>
             <option value="A">Test A</option>
             <option value="B">Test B</option>
           </select>
