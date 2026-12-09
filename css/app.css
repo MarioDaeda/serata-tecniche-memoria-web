@@ -1615,3 +1615,45 @@ h1, h2, h3 {
 .btn {
   letter-spacing: -0.01em;
 }
+
+
+/* Stacked math fraction for crisp mobile readability */
+.math-fraction-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 12px;
+  font-family: var(--font-mono);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.math-lhs {
+  white-space: nowrap;
+}
+
+.math-frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+}
+
+.math-num {
+  padding: 0 8px 5px;
+  border-bottom: 2px solid currentColor;
+  white-space: nowrap;
+}
+
+.math-den {
+  padding: 5px 8px 0;
+  white-space: nowrap;
+}
+
+.math-radicand {
+  border-top: 2px solid currentColor;
+  padding: 1px 3px 0 2px;
+  margin-left: 1px;
+}

@@ -122,7 +122,7 @@
       "maxRecallPoints": 5,
       "maxComprehensionPoints": 5,
       "formulaName": "Distanza punto-retta nel piano cartesiano",
-      "studyHtml": "<div class=\"math-study-card\"><p><strong>Distanza euclidea (ortogonale) tra un punto e una retta:</strong></p><p class=\"math-formula-main\"><strong>d(P, r) = |a &middot; x<sub>0</sub> + b &middot; y<sub>0</sub> + c| / &radic;(a<sup>2</sup> + b<sup>2</sup>)</strong></p><p><strong>Equazione implicita della retta r:</strong></p><p class=\"math-formula-sub\"><strong>a &middot; x + b &middot; y + c = 0</strong></p><ul><li><strong>d(P, r)</strong>: distanza minima (ortogonale) tra il punto P e la retta r</li><li><strong>P(x<sub>0</sub>, y<sub>0</sub>)</strong>: coordinate cartesiane del punto P</li><li><strong>a, b, c</strong>: coefficienti reali della retta in forma implicita (con <em>a</em> e <em>b</em> non entrambi nulli)</li></ul></div>",
+      "studyHtml": "<div class=\"math-study-card\"><p><strong>Distanza ortogonale tra un punto P e una retta r:</strong></p><div class=\"math-formula-main math-fraction-wrap\"><span class=\"math-lhs\">d(P, r) =</span><span class=\"math-frac\"><span class=\"math-num\">|a &middot; x<sub>0</sub> + b &middot; y<sub>0</sub> + c|</span><span class=\"math-den\">&radic;<span class=\"math-radicand\">a<sup>2</sup> + b<sup>2</sup></span></span></span></div><p><strong>Equazione implicita della retta r:</strong></p><p class=\"math-formula-sub\"><strong>a &middot; x + b &middot; y + c = 0</strong></p><ul><li><strong>d(P, r)</strong>: distanza minima (ortogonale) tra il punto P e la retta r</li><li><strong>P(x<sub>0</sub>, y<sub>0</sub>)</strong>: coordinate cartesiane del punto P</li><li><strong>a, b, c</strong>: coefficienti reali della retta in forma implicita (con <em>a</em> e <em>b</em> non entrambi nulli)</li></ul></div>",
       "applicationProblem": {
         "promptText": "Calcola la distanza d del punto P(2, 1) dalla retta r: 3x + 4y - 5 = 0 (senza calcolatrice).",
         "finalPrompt": "Distanza d =",
@@ -137,10 +137,10 @@
       "type": "dates",
       "enabled": true,
       "title": "5 date storiche poco note",
-      "instructionStudy": "Memorizza per ciascuno dei 5 eventi l'anno esatto e la spiegazione storica (3 minuti).",
-      "instructionRecall": "Per ogni evento (in ordine mescolato), scrivi l'anno esatto a 4 cifre e scegli l'unica spiegazione corretta tra le 4 alternative (3 minuti e 30 secondi).",
-      "studySeconds": 180,
-      "recallSeconds": 210,
+      "instructionStudy": "Memorizza per ciascuno dei 5 eventi l'anno esatto e la spiegazione storica (4 minuti).",
+      "instructionRecall": "Per ogni evento (in ordine mescolato), scrivi l'anno esatto a 4 cifre e scegli l'unica spiegazione corretta tra le 4 alternative (4 minuti e 30 secondi).",
+      "studySeconds": 240,
+      "recallSeconds": 270,
       "maxRecallPoints": 10,
       "maxComprehensionPoints": 5,
       "items": [
