@@ -1663,12 +1663,25 @@ function renderMathRecall(section, answers) {
       const isErone = /erone/i.test(String(section.formulaName || ""));
       const mathRefHtml = isErone
         ? `
-          <div class="math-ref-main">A = &radic;[p &middot; (p &minus; a) &middot; (p &minus; b) &middot; (p &minus; c)]</div>
-          <div class="math-ref-sub">p = (a + b + c) / 2</div>
+          <div class="math-fraction-wrap" style="padding: 6px 2px; font-size: clamp(0.72rem, 2.5vw, 0.95rem);">
+            <span class="math-lhs">A =</span>
+            <span class="math-frac">
+              <span class="math-num">
+                <span class="math-sqrt-sign">&radic;</span><span class="math-radicand math-radicand--2line"><span>(a + b + c)(a + b &minus; c)</span><span>(a &minus; b + c)(&minus;a + b + c)</span></span>
+              </span>
+              <span class="math-den">4</span>
+            </span>
+          </div>
         `
         : `
-          <div class="math-ref-main">d(P, r) = |a&middot;x<sub>0</sub> + b&middot;y<sub>0</sub> + c| / &radic;(a<sup>2</sup> + b<sup>2</sup>)</div>
-          <div class="math-ref-sub">a&middot;x + b&middot;y + c = 0</div>
+          <div class="math-fraction-wrap" style="padding: 6px 2px; font-size: clamp(0.75rem, 2.6vw, 0.95rem);">
+            <span class="math-lhs">d(P, r) =</span>
+            <span class="math-frac">
+              <span class="math-num">|a &middot; x<sub>0</sub> + b &middot; y<sub>0</sub> + c|</span>
+              <span class="math-den">&radic;<span class="math-radicand">a<sup>2</sup> + b<sup>2</sup></span></span>
+            </span>
+          </div>
+          <div class="math-ref-sub">a &middot; x + b &middot; y + c = 0</div>
         `;
 
       return `
