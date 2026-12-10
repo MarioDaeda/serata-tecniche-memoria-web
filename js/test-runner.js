@@ -213,7 +213,6 @@ function isMathFreeDrawMode(section) {
     section &&
     section.type === "math" &&
     ctx &&
-    Number(ctx.round) === 2 &&
     ctx.mode === "recall"
   );
 }
