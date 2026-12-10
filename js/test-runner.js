@@ -1661,27 +1661,35 @@ function renderMathRecall(section, answers) {
       }
 
       const isErone = /erone/i.test(String(section.formulaName || ""));
-      const mathRefHtml = isErone
+      const refPanelHtml = isErone
         ? `
-          <div class="math-fraction-wrap" style="padding: 6px 2px; font-size: clamp(0.72rem, 2.5vw, 0.95rem);">
-            <span class="math-lhs">A =</span>
-            <span class="math-frac">
-              <span class="math-num">
-                <span class="math-sqrt-sign">&radic;</span><span class="math-radicand math-radicand--2line"><span>(a + b + c)(a + b &minus; c)</span><span>(a &minus; b + c)(&minus;a + b + c)</span></span>
-              </span>
-              <span class="math-den">4</span>
-            </span>
+          <div class="chem-compare-panel">
+            <span class="field-label">Formula corretta</span>
+            <button
+              type="button"
+              class="chem-compare-frame"
+              data-zoom-src="./assets/svg/test_A/erone_formula.svg"
+              data-zoom-title="Formula corretta — Erone"
+              aria-label="Ingrandisci la formula corretta"
+            >
+              <img src="./assets/svg/test_A/erone_formula.svg" alt="Formula di Erone corretta" class="chem-compare-img" />
+            </button>
           </div>
         `
         : `
-          <div class="math-fraction-wrap" style="padding: 6px 2px; font-size: clamp(0.75rem, 2.6vw, 0.95rem);">
-            <span class="math-lhs">d(P, r) =</span>
-            <span class="math-frac">
-              <span class="math-num">|a &middot; x<sub>0</sub> + b &middot; y<sub>0</sub> + c|</span>
-              <span class="math-den">&radic;<span class="math-radicand">a<sup>2</sup> + b<sup>2</sup></span></span>
-            </span>
+          <div class="chem-compare-panel">
+            <span class="field-label">Formula corretta</span>
+            <div class="chem-compare-frame chem-compare-frame--math">
+              <div class="math-fraction-wrap" style="padding: 6px 2px; font-size: clamp(0.75rem, 2.6vw, 0.95rem);">
+                <span class="math-lhs">d(P, r) =</span>
+                <span class="math-frac">
+                  <span class="math-num">|a &middot; x<sub>0</sub> + b &middot; y<sub>0</sub> + c|</span>
+                  <span class="math-den">&radic;<span class="math-radicand">a<sup>2</sup> + b<sup>2</sup></span></span>
+                </span>
+              </div>
+              <div class="math-ref-sub">a &middot; x + b &middot; y + c = 0</div>
+            </div>
           </div>
-          <div class="math-ref-sub">a &middot; x + b &middot; y + c = 0</div>
         `;
 
       return `
@@ -1692,16 +1700,10 @@ function renderMathRecall(section, answers) {
 
           <div class="chem-compare-grid">
             ${userPanelHtml}
-
-            <div class="chem-compare-panel">
-              <span class="field-label">Formula corretta</span>
-              <div class="chem-compare-frame chem-compare-frame--math">
-                ${mathRefHtml}
-              </div>
-            </div>
+            ${refPanelHtml}
           </div>
 
-          ${answers.photoDataUrl || answers.drawingDataUrl ? `<p class="chem-zoom-hint">Tocca la tua immagine per ingrandirla</p>` : ""}
+          <p class="chem-zoom-hint">Tocca un'immagine per ingrandirla</p>
 
           <div class="chem-eval-prompt">
             <p class="question-prompt" style="margin-bottom: 10px;">La formula che hai scritto è corretta?</p>

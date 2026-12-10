@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 168" width="460" height="168" role="img" aria-label="Formula di Erone: A uguale radice quadrata di (a+b+c)(a+b-c)(a-b+c)(-a+b+c) tutto diviso 4">
+  <rect width="460" height="168" rx="12" fill="#ffffff" />
+  <style>
+    .lhs { font-family: "Cambria Math", "Times New Roman", Georgia, serif; font-size: 34px; font-weight: 700; fill: #0f172a; }
+    .rad { font-family: "Cambria Math", "Times New Roman", Georgia, serif; font-size: 25px; font-weight: 700; fill: #0f172a; }
+    .den { font-family: "Cambria Math", "Times New Roman", Georgia, serif; font-size: 34px; font-weight: 700; fill: #0f172a; }
+  </style>
+
+  <!-- A = -->
+  <text x="20" y="114" class="lhs">A =</text>
+
+  <!-- Radical symbol seamlessly joined to overline -->
+  <path d="M 96 68 L 106 62 L 118 96 L 136 22 L 434 22" fill="none" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Two clean centered lines inside the radical -->
+  <text x="285" y="56" text-anchor="middle" class="rad">(a + b + c)(a + b &#x2212; c)</text>
+  <text x="285" y="90" text-anchor="middle" class="rad">(a &#x2212; b + c)(&#x2212;a + b + c)</text>
+
+  <!-- Fraction bar -->
+  <line x1="92" y1="108" x2="438" y2="108" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round" />
+
+  <!-- Denominator 4 -->
+  <text x="265" y="148" text-anchor="middle" class="den">4</text>
+</svg>

@@ -122,7 +122,7 @@
       "maxRecallPoints": 5,
       "maxComprehensionPoints": 5,
       "formulaName": "Formula di Erone",
-      "studyHtml": "<div class=\"math-study-card\"><p><strong>Area del triangolo noti i tre lati:</strong></p><div class=\"math-formula-main math-fraction-wrap\"><span class=\"math-lhs\">A =</span><span class=\"math-frac\"><span class=\"math-num\"><span class=\"math-sqrt-sign\">&radic;</span><span class=\"math-radicand math-radicand--2line\"><span>(a + b + c)(a + b &minus; c)</span><span>(a &minus; b + c)(&minus;a + b + c)</span></span></span><span class=\"math-den\">4</span></span></div><ul><li><strong>A</strong>: area del triangolo</li><li><strong>a, b, c</strong>: lunghezze dei tre lati del triangolo</li></ul></div>",
+      "studyHtml": "<div class=\"math-study-card\"><p><strong>Area del triangolo noti i tre lati:</strong></p><div style=\"text-align:center;margin:10px 0;\"><img src=\"./assets/svg/test_A/erone_formula.svg\" alt=\"Formula di Erone\" style=\"width:100%;max-width:440px;height:auto;border:1px solid var(--border);border-radius:10px;background:#fff;\" /></div><ul><li><strong>A</strong>: area del triangolo</li><li><strong>a, b, c</strong>: lunghezze dei tre lati del triangolo</li></ul></div>",
       "applicationProblem": {
         "promptText": "Calcola l'area A di un triangolo con lati a = 4, b = 13 e c = 15 (senza calcolatrice).",
         "finalPrompt": "Area A =",
