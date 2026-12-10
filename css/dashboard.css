@@ -1331,36 +1331,37 @@ td.num {
 }
 
 
-/* Subtle Learnis watermark in background + crisp header logo */
+/* Compact Learnis header logo + watermark behind the 6th bar of Prima/Dopo chart */
 .header-learnis-logo {
-  height: 44px;
+  height: 28px;
   width: auto;
   filter: brightness(0) invert(1);
-  opacity: 0.95;
+  opacity: 0.92;
   flex-shrink: 0;
 }
 
-body {
+.rounds-chart-card {
   position: relative;
+  overflow: hidden;
 }
 
-body::before {
+.rounds-chart-card::before {
   content: "";
-  position: fixed;
+  position: absolute;
   inset: 0;
   background-image: url("../assets/learnis-logo.png");
   background-repeat: no-repeat;
-  background-position: center 54%;
-  background-size: min(62vw, 660px) auto;
+  background-position: 92% 48%;
+  background-size: min(26%, 260px) auto;
   filter: brightness(0) invert(1);
-  opacity: 0.11;
+  opacity: 0.12;
   pointer-events: none;
   z-index: 0;
 }
 
-.rounds-chart-card,
-.pd-card {
-  background: rgba(18, 24, 34, 0.86);
+.rounds-chart-card > * {
+  position: relative;
+  z-index: 1;
 }
 
 .dashboard-shell,
