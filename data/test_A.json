@@ -1,8 +1,8 @@
 {
   "testId": "A",
   "title": "Test A — Batteria Iniziale",
-  "subtitle": "6 sezioni · 88 punti totali · 0 suggerimenti",
-  "rubricTotal": 88,
+  "subtitle": "6 sezioni · 85 punti totali · 0 suggerimenti",
+  "rubricTotal": 85,
   "sections": [
     {
       "id": "cifre",
@@ -122,7 +122,7 @@
       "maxRecallPoints": 5,
       "maxComprehensionPoints": 5,
       "formulaName": "Formula di Erone",
-      "studyHtml": "<div class=\"math-study-card\"><p><strong>Area del triangolo noti i tre lati:</strong></p><p class=\"math-formula-main\"><strong>A = &radic;[p &middot; (p &minus; a) &middot; (p &minus; b) &middot; (p &minus; c)]</strong></p><p><strong>Formula ausiliaria (semiperimetro):</strong></p><p class=\"math-formula-sub\"><strong>p = (a + b + c) / 2</strong></p><ul><li><strong>A</strong>: area del triangolo</li><li><strong>a, b, c</strong>: lunghezze dei tre lati del triangolo (con <em>a, b, c &gt; 0</em> e disuguaglianza triangolare soddisfatta)</li><li><strong>p</strong>: semiperimetro del triangolo</li></ul></div>",
+      "studyHtml": "<div class=\"math-study-card\"><p><strong>Area del triangolo noti i tre lati:</strong></p><div class=\"math-formula-main math-fraction-wrap\"><span class=\"math-lhs\">A =</span><span class=\"math-frac\"><span class=\"math-num\">&radic;<span class=\"math-radicand\">(a + b + c)(a + b &minus; c)(a &minus; b + c)(&minus;a + b + c)</span></span><span class=\"math-den\">4</span></span></div><ul><li><strong>A</strong>: area del triangolo</li><li><strong>a, b, c</strong>: lunghezze dei tre lati del triangolo</li></ul></div>",
       "applicationProblem": {
         "promptText": "Calcola l'area A di un triangolo con lati a = 4, b = 13 e c = 15 (senza calcolatrice).",
         "finalPrompt": "Area A =",
@@ -136,13 +136,13 @@
       "id": "date",
       "type": "dates",
       "enabled": true,
-      "title": "5 date storiche poco note",
-      "instructionStudy": "Memorizza per ciascuno dei 5 eventi l'anno esatto e la spiegazione storica (3 minuti).",
+      "title": "4 date storiche poco note",
+      "instructionStudy": "Memorizza per ciascuno dei 4 eventi l'anno esatto e la spiegazione storica (3 minuti).",
       "instructionRecall": "Per ogni evento (in ordine mescolato), scrivi l'anno esatto a 4 cifre e scegli l'unica spiegazione corretta tra le 4 alternative (3 minuti e 30 secondi).",
       "studySeconds": 180,
       "recallSeconds": 210,
-      "maxRecallPoints": 10,
-      "maxComprehensionPoints": 5,
+      "maxRecallPoints": 8,
+      "maxComprehensionPoints": 4,
       "items": [
         {
           "id": "d1",
@@ -207,25 +207,9 @@
           ],
           "correctDetailId": "a",
           "detailPoints": 1
-        },
-        {
-          "id": "d5",
-          "year": 1895,
-          "yearPoints": 2,
-          "studyEvent": "1895 — Il 27 novembre a Parigi, Alfred Nobel firma al Club Svedese-Norvegese il testamento che destina la maggior parte del proprio patrimonio all'istituzione dei cinque premi internazionali annuali (Fisica, Chimica, Medicina, Letteratura e Pace).",
-          "recallPrompt": "La firma del celebre testamento di Alfred Nobel a Parigi.",
-          "detailQuestion": "Come veniva destinato il patrimonio secondo le volontà di quel testamento?",
-          "detailChoices": [
-            { "id": "a", "text": "Alla creazione di un istituto politecnico svedese dedicato alle ricerche chimiche" },
-            { "id": "b", "text": "A borse di studio quinquennali per giovani ingegneri europei e nordamericani" },
-            { "id": "c", "text": "All'istituzione di cinque premi annuali in Fisica, Chimica, Medicina, Letteratura e Pace" },
-            { "id": "d", "text": "Al finanziamento di brevetti civili per sostituire gli esplosivi militari in miniera" }
-          ],
-          "correctDetailId": "c",
-          "detailPoints": 1
         }
       ],
-      "recallOrder": ["d4", "d2", "d5", "d1", "d3"]
+      "recallOrder": ["d4", "d2", "d1", "d3"]
     }
   ]
 }
