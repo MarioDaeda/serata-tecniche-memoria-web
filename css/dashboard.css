@@ -1331,7 +1331,15 @@ td.num {
 }
 
 
-/* Subtle Learnis watermark in background */
+/* Subtle Learnis watermark in background + crisp header logo */
+.header-learnis-logo {
+  height: 44px;
+  width: auto;
+  filter: brightness(0) invert(1);
+  opacity: 0.95;
+  flex-shrink: 0;
+}
+
 body {
   position: relative;
 }
@@ -1343,11 +1351,16 @@ body::before {
   background-image: url("../assets/learnis-logo.png");
   background-repeat: no-repeat;
   background-position: center 54%;
-  background-size: min(56vw, 560px) auto;
+  background-size: min(62vw, 660px) auto;
   filter: brightness(0) invert(1);
-  opacity: 0.045;
+  opacity: 0.11;
   pointer-events: none;
   z-index: 0;
+}
+
+.rounds-chart-card,
+.pd-card {
+  background: rgba(18, 24, 34, 0.86);
 }
 
 .dashboard-shell,
