@@ -1351,10 +1351,10 @@ td.num {
   inset: 0;
   background-image: url("../assets/learnis-logo.png");
   background-repeat: no-repeat;
-  background-position: 92% 48%;
-  background-size: min(26%, 260px) auto;
+  background-position: center 52%;
+  background-size: min(72%, 680px) auto;
   filter: brightness(0) invert(1);
-  opacity: 0.12;
+  opacity: 0.10;
   pointer-events: none;
   z-index: 0;
 }
