@@ -98,7 +98,7 @@
         { "id": "v02", "language": "Spagnolo", "foreign": "candado", "italian": "lucchetto", "accepted": ["candado"] },
         { "id": "v04", "language": "Francese", "foreign": "hibou", "italian": "gufo", "accepted": ["hibou"] },
         { "id": "v06", "language": "Francese", "foreign": "bougie", "italian": "candela", "accepted": ["bougie"] },
-        { "id": "v07", "language": "Inglese", "foreign": "thimble", "italian": "ditale", "accepted": ["thimble"] },
+        { "id": "v08", "language": "Inglese", "foreign": "badger", "italian": "tasso (animale)", "accepted": ["badger"] },
         { "id": "v09", "language": "Inglese", "foreign": "skillet", "italian": "padella", "accepted": ["skillet"] },
         { "id": "v10", "language": "Tedesco", "foreign": "Kissen", "italian": "cuscino", "accepted": ["Kissen"] },
         { "id": "v11", "language": "Tedesco", "foreign": "Gabel", "italian": "forchetta", "accepted": ["Gabel"] }
@@ -106,7 +106,7 @@
       "recallOrder": [
         "v02", "v01",
         "v06", "v04",
-        "v09", "v07",
+        "v09", "v08",
         "v11", "v10"
       ]
     },
